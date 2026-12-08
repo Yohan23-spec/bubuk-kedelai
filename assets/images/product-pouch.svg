@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="packTitle packDesc">
+  <title id="packTitle">Ilustrasi kemasan Bubuk Kedelai Ibu Rizal</title>
+  <desc id="packDesc">Ilustrasi kemasan kantong berdiri berwarna krem dengan label hijau zaitun dan tulisan Ibu Rizal Bubuk Kedelai.</desc>
+
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f7f0e0"/>
+      <stop offset="0.22" stop-color="#fbf6ea"/>
+      <stop offset="0.62" stop-color="#f2e8d4"/>
+      <stop offset="0.87" stop-color="#e4d5b8"/>
+      <stop offset="1" stop-color="#d8c6a6"/>
+    </linearGradient>
+    <linearGradient id="sideShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e2a1c" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#1e2a1c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1e2a1c" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="seal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe3cb"/>
+      <stop offset="0.45" stop-color="#f9f2e4"/>
+      <stop offset="1" stop-color="#e0cfae"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2c3a22"/>
+      <stop offset="1" stop-color="#1d2a1b"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c09a5b" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c09a5b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-40%" y="-25%" width="180%" height="170%">
+      <feDropShadow dx="0" dy="26" stdDeviation="22" flood-color="#1a2117" flood-opacity="0.32"/>
+    </filter>
+    <filter id="labelShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0d130b" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="pouchClip">
+      <path d="M126 128 h348 c9 0 15 7 15 16 v500 c0 30-16 46-46 46 H157 c-30 0-46-16-46-46 V144 c0-9 6-16 15-16 z"/>
+    </clipPath>
+  </defs>
+
+  <!-- cast shadow on ground -->
+  <ellipse cx="300" cy="704" rx="196" ry="24" fill="#0d130b" opacity="0.16"/>
+
+  <!-- pouch body -->
+  <g filter="url(#softShadow)">
+    <path d="M126 128 h348 c9 0 15 7 15 16 v500 c0 30-16 46-46 46 H157 c-30 0-46-16-46-46 V144 c0-9 6-16 15-16 z" fill="url(#body)"/>
+
+    <!-- top seal -->
+    <path d="M118 108 h364 c6 0 10 4 10 10 v22 H108 v-22 c0-6 4-10 10-10 z" fill="url(#seal)"/>
+    <g stroke="#c9b693" stroke-width="1.4" opacity="0.6">
+      <line x1="126" y1="120" x2="474" y2="120"/>
+      <line x1="126" y1="126" x2="474" y2="126"/>
+      <line x1="126" y1="132" x2="474" y2="132"/>
+    </g>
+    <!-- tear notch -->
+    <path d="M447 146 l14 0 l-14 9 z" fill="#c9b693" opacity="0.85"/>
+
+    <!-- side gussets -->
+    <path d="M126 150 v508 c0 6 4 10 10 10 h8 V140 h-8 c-6 0-10 4-10 10 z" fill="#ffffff" opacity="0.28"/>
+    <path d="M474 150 v508 c0 6-4 10-10 10 h-8 V140 h8 c6 0 10 4 10 10 z" fill="#7a5a3f" opacity="0.1"/>
+
+    <!-- label -->
+    <g filter="url(#labelShadow)">
+      <rect x="160" y="196" width="280" height="330" rx="18" fill="url(#label)"/>
+      <circle cx="300" cy="252" r="46" fill="#c09a5b" opacity="0.14"/>
+      <circle cx="300" cy="252" r="46" fill="none" stroke="#c09a5b" stroke-opacity="0.55" stroke-width="1"/>
+    </g>
+
+    <!-- soy leaf mark -->
+    <g transform="translate(300 252)" fill="none" stroke="#c9a86a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 22 C-4 4 -16 -8 -26 -14 C-6 -20 22 -12 22 8 C22 16 12 22 0 22 Z" fill="#c9a86a" fill-opacity="0.16"/>
+      <path d="M0 22 C0 6 -6 -8 -18 -18"/>
+    </g>
+
+    <!-- brand -->
+    <text x="300" y="352" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" letter-spacing="1" fill="#f6efdf">Ibu Rizal</text>
+    <line x1="228" y1="374" x2="372" y2="374" stroke="#c9a86a" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="300" y="404" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13.5" letter-spacing="5.2" fill="#cbb98f">BUBUK KEDELAI</text>
+
+    <text x="300" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#aeb795">dari kedelai pilihan</text>
+
+    <!-- netto placeholder -->
+    <text x="300" y="500" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="10" letter-spacing="3.4" fill="#8c9a74">NETTO 250 g</text>
+
+    <!-- label gloss -->
+    <path d="M160 214 q0-18 18-18 h244 l-60 330 h-202 z" fill="#ffffff" opacity="0.045"/>
+
+    <!-- bottom copy -->
+    <text x="300" y="576" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" letter-spacing="2.6" fill="#8a7a5d">PRODUK OLAHAN KEDELAI</text>
+    <text x="300" y="596" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="8" letter-spacing="2" fill="#a3937a">KEMASAN ILUSTRATIF</text>
+
+    <!-- overall gloss + shade -->
+    <rect x="112" y="108" width="376" height="596" fill="url(#gloss)" clip-path="url(#pouchClip)"/>
+    <rect x="112" y="108" width="376" height="596" fill="url(#sideShade)" clip-path="url(#pouchClip)"/>
+  </g>
+
+  <!-- ambient gold glow -->
+  <circle cx="300" cy="300" r="290" fill="url(#goldGlow)" opacity="0.5" style="mix-blend-mode:screen"/>
+
+  <!-- scattered powder hint -->
+  <g fill="#d9c9a9" opacity="0.55">
+    <circle cx="452" cy="690" r="3.2"/>
+    <circle cx="470" cy="700" r="2.2"/>
+    <circle cx="140" cy="694" r="2.6"/>
+    <circle cx="122" cy="702" r="1.8"/>
+  </g>
+</svg>

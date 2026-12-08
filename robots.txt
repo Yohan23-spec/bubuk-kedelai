@@ -1,0 +1,6 @@
+# Dibolehkan untuk semua crawler
+User-agent: *
+Allow: /
+
+# Sitemap produksi GitHub Pages
+Sitemap: https://yohan23-spec.github.io/bubuk-kedelai/sitemap.xml
