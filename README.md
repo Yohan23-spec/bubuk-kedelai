@@ -17,6 +17,7 @@ Website statis satu halaman (one-page) untuk memperkenalkan dan mempromosikan **
 | Dependensi | Hanya Google Fonts (dapat diganti font lokal) |
 | Build step | Tidak ada — cukup buka `index.html` |
 | Hosting | GitHub Pages, Netlify, Vercel, atau hosting statis apa pun |
+| Repositori | [Yohan23-spec/bubuk-kedelai](https://github.com/Yohan23-spec/bubuk-kedelai) (public) |
 | Bahasa | Indonesia |
 
 ---
@@ -213,7 +214,7 @@ Pengujian utama dilakukan dengan Chromium melalui Playwright pada 14 lebar layar
 | Aksesibilitas | Skip link, landmark, heading berurutan, alt text, label form, `aria-*`, dan kontras teks utama; tidak ada ID ganda |
 | File lokal (`file://`) | Uji `file://` sebelumnya berjalan. Setelah pembaruan, seluruh 24 referensi aset lokal pada `index.html` tersedia dan tidak ada path absolut |
 | Halaman 404 | Tampil benar dengan nama “Bubuk Kedelai Ibu Rizal”, aset termuat, dan tautan kembali ke beranda berfungsi; `<base>` disiapkan untuk path proyek GitHub Pages |
-| GitHub Pages | Struktur siap deploy; **belum dipublikasikan** dan belum diuji di domain produksi |
+| GitHub Pages | Kode sudah di-push ke `main` di <https://github.com/Yohan23-spec/bubuk-kedelai>. GitHub Pages **belum diaktifkan**, sehingga situs belum diuji di domain produksi |
 
 > Catatan: pengujian visual dan interaksi di atas dilakukan pada Chromium. Firefox dan Safari belum diuji secara manual; disarankan pemeriksaan singkat sebelum publikasi. Pengujian kontras otomatis sempat menandai teks di atas foto, tetapi pemeriksaan manual menunjukkan teks tersebut memakai overlay gelap dan tetap terbaca.
 
